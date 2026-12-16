@@ -276,12 +276,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The Production repository comprises a subset of <a href="./community.html">Community</a> package releases which are mutually compatible and meet a high standard of quality. R-multiverse deploys Production in <a href="#schedule">periodic snapshots throughout the year</a>. Prior to each snapshot, packages undergo a <a href="#staging">Staging</a> process that gradually freezes release candidates and their dependencies.</p>
 <section id="users" class="level2">
 <h2 class="anchored" data-anchor-id="users">Users</h2>
-<p>The current Production snapshot was deployed on 2026-09-15, and it has 78 packages. The snapshot includes sources, Mac OS binaries, and Windows binaries.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> The snapshot was tested with the base R 4.6 and <a href="https://cran.r-project.org/">CRAN</a> packages from the <a href="#staging">dependency freeze</a> on 2026-07-15. Please use the 2026-07-15 version of CRAN from <a href="https://packagemanager.posit.co">Posit Public Package Manager (p3m)</a> to install dependencies:<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>The current Production snapshot was deployed on 2026-12-15, and it has 81 packages. The snapshot includes sources, Mac OS binaries, and Windows binaries.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> The snapshot was tested with the base R 4.6 and <a href="https://cran.r-project.org/">CRAN</a> packages from the <a href="#staging">dependency freeze</a> on 2026-10-15. Please use the 2026-10-15 version of CRAN from <a href="https://packagemanager.posit.co">Posit Public Package Manager (p3m)</a> to install dependencies:<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="st">"polars"</span>,</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">repos =</span> <span class="fu">c</span>(</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"https://production.r-multiverse.org/2026-09-15"</span>,</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"https://packagemanager.posit.co/cran/2026-07-15"</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"https://production.r-multiverse.org/2026-12-15"</span>,</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"https://packagemanager.posit.co/cran/2026-10-15"</span></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  )</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
@@ -399,23 +399,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The following table lists all past and present Production snapshots, with more recent snapshots listed higher. Snapshots over a year old do not have binaries. The table includes the start date of each phase of <a href="#staging">Staging</a> and the compatible version of base R. The URLs for the <code>repos</code> argument of <code>install.packages()</code> can be inferred from the dates below.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="sfouzxqdbf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#sfouzxqdbf table {
+<div id="yyzjteedya" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#yyzjteedya table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#sfouzxqdbf thead, #sfouzxqdbf tbody, #sfouzxqdbf tfoot, #sfouzxqdbf tr, #sfouzxqdbf td, #sfouzxqdbf th {
+#yyzjteedya thead, #yyzjteedya tbody, #yyzjteedya tfoot, #yyzjteedya tr, #yyzjteedya td, #yyzjteedya th {
   border-style: none;
 }
 
-#sfouzxqdbf p {
+#yyzjteedya p {
   margin: 0;
   padding: 0;
 }
 
-#sfouzxqdbf .gt_table {
+#yyzjteedya .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -441,12 +441,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-left-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_caption {
+#yyzjteedya .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#sfouzxqdbf .gt_title {
+#yyzjteedya .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -458,7 +458,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-width: 0;
 }
 
-#sfouzxqdbf .gt_subtitle {
+#yyzjteedya .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -470,7 +470,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-width: 0;
 }
 
-#sfouzxqdbf .gt_heading {
+#yyzjteedya .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -482,13 +482,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_bottom_border {
+#yyzjteedya .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_col_headings {
+#yyzjteedya .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -503,7 +503,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_col_heading {
+#yyzjteedya .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -523,7 +523,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#sfouzxqdbf .gt_column_spanner_outer {
+#yyzjteedya .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -535,15 +535,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 4px;
 }
 
-#sfouzxqdbf .gt_column_spanner_outer:first-child {
+#yyzjteedya .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#sfouzxqdbf .gt_column_spanner_outer:last-child {
+#yyzjteedya .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#sfouzxqdbf .gt_column_spanner {
+#yyzjteedya .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -555,11 +555,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   width: 100%;
 }
 
-#sfouzxqdbf .gt_spanner_row {
+#yyzjteedya .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#sfouzxqdbf .gt_group_heading {
+#yyzjteedya .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -585,7 +585,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   text-align: left;
 }
 
-#sfouzxqdbf .gt_empty_group_heading {
+#yyzjteedya .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -600,15 +600,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: middle;
 }
 
-#sfouzxqdbf .gt_from_md > :first-child {
+#yyzjteedya .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#sfouzxqdbf .gt_from_md > :last-child {
+#yyzjteedya .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#sfouzxqdbf .gt_row {
+#yyzjteedya .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -627,7 +627,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#sfouzxqdbf .gt_stub {
+#yyzjteedya .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -640,7 +640,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#sfouzxqdbf .gt_stub_row_group {
+#yyzjteedya .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -654,15 +654,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: top;
 }
 
-#sfouzxqdbf .gt_row_group_first td {
+#yyzjteedya .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#sfouzxqdbf .gt_row_group_first th {
+#yyzjteedya .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#sfouzxqdbf .gt_summary_row {
+#yyzjteedya .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -672,16 +672,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#sfouzxqdbf .gt_first_summary_row {
+#yyzjteedya .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_first_summary_row.thick {
+#yyzjteedya .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#sfouzxqdbf .gt_last_summary_row {
+#yyzjteedya .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -691,7 +691,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_grand_summary_row {
+#yyzjteedya .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -701,7 +701,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#sfouzxqdbf .gt_first_grand_summary_row {
+#yyzjteedya .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -711,7 +711,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_last_grand_summary_row_top {
+#yyzjteedya .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -721,11 +721,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_striped {
+#yyzjteedya .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#sfouzxqdbf .gt_table_body {
+#yyzjteedya .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -734,7 +734,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_footnotes {
+#yyzjteedya .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -748,7 +748,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_footnote {
+#yyzjteedya .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -757,7 +757,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#sfouzxqdbf .gt_sourcenotes {
+#yyzjteedya .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -771,7 +771,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#sfouzxqdbf .gt_sourcenote {
+#yyzjteedya .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -779,72 +779,72 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#sfouzxqdbf .gt_left {
+#yyzjteedya .gt_left {
   text-align: left;
 }
 
-#sfouzxqdbf .gt_center {
+#yyzjteedya .gt_center {
   text-align: center;
 }
 
-#sfouzxqdbf .gt_right {
+#yyzjteedya .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#sfouzxqdbf .gt_font_normal {
+#yyzjteedya .gt_font_normal {
   font-weight: normal;
 }
 
-#sfouzxqdbf .gt_font_bold {
+#yyzjteedya .gt_font_bold {
   font-weight: bold;
 }
 
-#sfouzxqdbf .gt_font_italic {
+#yyzjteedya .gt_font_italic {
   font-style: italic;
 }
 
-#sfouzxqdbf .gt_super {
+#yyzjteedya .gt_super {
   font-size: 65%;
 }
 
-#sfouzxqdbf .gt_footnote_marks {
+#yyzjteedya .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#sfouzxqdbf .gt_asterisk {
+#yyzjteedya .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#sfouzxqdbf .gt_indent_1 {
+#yyzjteedya .gt_indent_1 {
   text-indent: 5px;
 }
 
-#sfouzxqdbf .gt_indent_2 {
+#yyzjteedya .gt_indent_2 {
   text-indent: 10px;
 }
 
-#sfouzxqdbf .gt_indent_3 {
+#yyzjteedya .gt_indent_3 {
   text-indent: 15px;
 }
 
-#sfouzxqdbf .gt_indent_4 {
+#yyzjteedya .gt_indent_4 {
   text-indent: 20px;
 }
 
-#sfouzxqdbf .gt_indent_5 {
+#yyzjteedya .gt_indent_5 {
   text-indent: 25px;
 }
 
-#sfouzxqdbf .katex-display {
+#yyzjteedya .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#sfouzxqdbf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#yyzjteedya div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -861,47 +861,53 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_right" headers="r">4.6</td>
+<td class="gt_row gt_right" headers="dependency_freeze">2026-10-15</td>
+<td class="gt_row gt_right" headers="candidate_freeze">2026-11-15</td>
+<td class="gt_row gt_right" headers="snapshot">2026-12-15</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_right" headers="r">4.6</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2026-07-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2026-08-15</td>
 <td class="gt_row gt_right" headers="snapshot">2026-09-15</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="gt_row gt_right" headers="r">4.5</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2026-04-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2026-05-15</td>
 <td class="gt_row gt_right" headers="snapshot">2026-06-15</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="gt_row gt_right" headers="r">4.5</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2026-01-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2026-02-15</td>
 <td class="gt_row gt_right" headers="snapshot">2026-03-15</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="gt_row gt_right" headers="r">4.5</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2025-10-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2025-11-15</td>
 <td class="gt_row gt_right" headers="snapshot">2025-12-15</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="gt_row gt_right" headers="r">4.5</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2025-07-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2025-08-15</td>
 <td class="gt_row gt_right" headers="snapshot">2025-09-15</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="gt_row gt_right" headers="r">4.5</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2025-04-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2025-05-15</td>
 <td class="gt_row gt_right" headers="snapshot">2025-06-15</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="gt_row gt_right" headers="r">4.4</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2025-01-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2025-02-15</td>
 <td class="gt_row gt_right" headers="snapshot">2025-03-15</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="gt_row gt_right" headers="r">4.4</td>
 <td class="gt_row gt_right" headers="dependency_freeze">2025-01-15</td>
 <td class="gt_row gt_right" headers="candidate_freeze">2025-01-15</td>
